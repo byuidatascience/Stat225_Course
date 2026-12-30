@@ -1,0 +1,37 @@
+---
+title: "Table Proportions: Therapy"
+subtitle: "Spaced Learning Activity"
+---
+
+
+# Introduction
+
+This is a synthetic dataset that compares the effectiveness of 2 different psychotherapies, Psychodynamic Therapy (PDT) and Cognitive Behavioral Therapy (CBT).  
+
+```{r}
+
+library(tidyverse)
+library(mosaic)
+library(rio)
+library(car)
+
+therapy <- read_csv('https://github.com/byuistats/Math221D_Course/raw/main/Data/CBT_vs_PDT_Treatment_Data.csv')
+
+glimpse(therapy)
+
+```
+
+
+Create a proportion table that shows the improvement level of each treatment.  (Should sum to 1 across treatment groups):
+
+```{r}
+
+
+```
+
+**QUESTION 1:** What percent of CBT patients improved?  
+__ANSWER__:  
+
+
+**QUESTION 2:** What percent of CBT patients worsened?  
+__ANSWER__:  

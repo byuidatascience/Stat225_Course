@@ -1,0 +1,96 @@
+---
+title: Confidence Intervals For Means - Practice
+execute:
+  echo: true
+  error: true
+  warning: false
+knitr:
+  opts_chunk:
+    message: false
+format:
+  html:
+    self-contained: true
+    embed-resources: true
+---
+
+
+
+# Introduction
+
+In this exercise, you will create several confidence intervals for an unknown __population mean__, $\mu$, based on your sample mean, $\bar x$.  
+
+Start by loading the libraries: 
+
+```{r}
+
+library(rio)
+library(mosaic)
+library(tidyverse)
+library(car)
+
+```
+
+
+
+# Creativity
+
+Create a 95% confidence interval for the __true population average__ creativity percentile (`Creativity_Percentile`) of Stat 225 students ($\mu_{\text{creativity}}$):  
+
+```{r}
+
+creativity <- read_csv('https://github.com/byuistats/Math221D_Course/raw/main/Data/creativity_personality_Clean.csv')
+
+t.test(, conf.level = )$conf.int
+```
+
+**QUESTION 1:** Explain the confidence interval in context of the research question:  
+__ANSWER__:  
+
+
+Create a 93% confidence interval for the __true population average__ number of siblings (`How_Many_Siblings`) of Stat 225 students($\mu_{\text{number of siblings}}$):  
+
+```{r}
+
+
+```
+
+**QUESTION 2:** Explain the confidence interval in context of the research question:  
+__ANSWER__:  
+
+
+
+
+# Medical Malpractice Lawsuits
+
+Create a 99% Confidence interval for the __true population average__ payout for operating on the wrong patient (`Wrong_Patient`) in malpractice lawsuits ($\mu_{\text{payout}}$):
+
+```{r}
+
+malpractice <- import("https://github.com/byuistats/Math221D_Course/raw/main/Data/WrongSiteWrongPatient.xlsx")
+
+```
+
+**QUESTION 3:** Explain the confidence interval in context of the research question:  
+__ANSWER__:  
+
+
+
+
+
+# Old Faithful
+
+
+Create a 90% Confidence Interval for the __true population average__ wait time for an Old Faithful eruption ($\mu_{\text{wait time}}$):  
+
+```{r}
+
+old_faithful <- rio::import("https://byuistats.github.io/M221R/Data/old_faithful.xlsx")
+
+
+```
+
+
+**QUESTION 4:** Explain the confidence interval in context of the research question:  
+__ANSWER__:  
+
+

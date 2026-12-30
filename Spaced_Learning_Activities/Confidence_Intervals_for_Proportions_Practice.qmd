@@ -1,0 +1,95 @@
+---
+title: "Confidence Intervals and Hypothesis Tests For Proportions - Practice"
+format:
+  html:
+    self-contained: true
+    embed-resources: true
+---
+
+
+
+# Introduction
+
+In this exercise, you will practice creating and interpreting confidence intervals for proportions.  
+
+
+# Bird Watching
+
+A wildlife researcher is studying a rare bird species in a southeast Idaho.  They identify a sample of 500 birds, and only 6 are found to be of this rare species. Estimate the proportion of the entire bird population that is this rare species using a 95% confidence interval.  
+
+
+
+```{r}
+
+prop.test(x = , n = , conf.level=)$conf.int
+
+```
+
+
+**QUESTION 1:** Interpret the confidence interval in context of the research question:  
+__ANSWER__:  
+
+
+**QUESTION 2:** Are the success-failure conditions for this confidence interval satisfied? Check $n\hat{p}$ and $n(1-\hat{p})$.  
+__ANSWER__:  
+
+**QUESTION 3:** Perform a statistical hypothesis test to see if the population proportion, $p$, is less than 3%.  Use $\alpha=0.05$.  
+
+```{r}
+
+prop.test(x=, n=, p=, alternative=)
+
+```
+
+
+**QUESTION 4:** What is the p-value for the above test?  
+__ANSWER__:  
+
+
+**QUESTION 5:** State your conclusion about the hypothesis test in context of the research question.  
+__ANSWER__:  
+
+**QUESTION 6:** Under the null hypothesis, are the success-failure conditions for the test satisfied? Check $np_0$ and $n(1-p_0)$.  
+__ANSWER__:  
+
+
+
+# Customer Satisfaction Survey
+
+A company surveyed 150 customers about their satisfaction, and 105 responded that they were satisfied. Estimate the proportion of all customers who are satisfied with the company's service using a 99% confidence level.  
+
+
+
+```{r}
+
+```
+
+
+**QUESTION 7:** Interpret the confidence interval in context of the research question:  
+__ANSWER__:  
+
+
+**QUESTION 8:** Are the success-failure conditions for this confidence interval satisfied? Check $n\hat{p}$ and $n(1-\hat{p})$.  
+__ANSWER__:  
+
+
+# Health Study
+
+A health study surveyed 250 individuals about their exercise habits, and 140 reported exercising regularly. Construct a 97.25% confidence interval for the proportion of the general population that exercises regularly.
+
+
+
+```{r}
+
+```
+
+
+**QUESTION 9:** Interpret the confidence interval in context of the research question:  
+__ANSWER__:  
+
+
+**QUESTION 10:** Are the success-failure conditions for this confidence interval satisfied? Check $n\hat{p}$ and $n(1-\hat{p})$.  
+__ANSWER__:  
+
+
+

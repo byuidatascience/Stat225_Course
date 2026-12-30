@@ -1,0 +1,81 @@
+---
+title: "Data Cleaning Practice"
+---
+
+# Introduction
+
+In this exercise, you'll practice the basics of data cleaning and visualization.  
+
+Load and explore the data then respond to the questions below.  
+
+
+```{r}
+library(tidyverse)
+library(mosaic)
+library(rio)
+library(car)
+
+real_estate <- read_csv('https://github.com/byuistats/Math221D_Course/raw/refs/heads/main/Data/MadisonCountyRealEstateA.csv')
+
+```
+
+**QUESTION 1:** Make a Histogram of `ListPrice`
+
+```{r}
+
+
+```
+
+**QUESTION 2:** What is the shape of the distribution of list prices?  
+__ANSWER__:  
+
+
+**QUESTION 3:** Make a table of summary statistics for `ListPrice`
+
+```{r}
+
+
+```
+
+
+
+**QUESTION 4:** What is the minimum value for list prices?  
+__ANSWER__:  
+
+
+
+Create a clean dataset that:
+
+  1. Removes houses that are more than $1M
+  2. Has only 1 Story houses
+  3. No Missing Elementary school information
+  4. Is in Rexburg
+  5. Contains only the columns: ListPrice, Style, Elementary, City, and IsFixerUpper
+  
+  
+```{r}
+
+
+```
+
+
+**QUESTION 5:** What percent of homes in the clean dataset are fixer-uppers?
+
+```{r}
+
+
+
+```
+
+**QUESTION 6:** Create a boxplot of `ListPrice` by elementary school using ggplot.  
+
+
+```{r}
+
+
+
+```
+
+
+**QUESTION 7:** Which Elementary school appears to have the lowest distribution of housing prices?  
+__ANSWER__:  
